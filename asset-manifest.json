@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/empire-menswear/static/css/main.5c0e3ea4.css",
+    "main.js": "/empire-menswear/static/js/main.c7eb3fcd.js",
+    "index.html": "/empire-menswear/index.html",
+    "main.5c0e3ea4.css.map": "/empire-menswear/static/css/main.5c0e3ea4.css.map",
+    "main.c7eb3fcd.js.map": "/empire-menswear/static/js/main.c7eb3fcd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5c0e3ea4.css",
+    "static/js/main.c7eb3fcd.js"
+  ]
+}
